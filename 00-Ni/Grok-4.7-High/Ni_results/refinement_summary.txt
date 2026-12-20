@@ -1,0 +1,13 @@
+Ni Rietveld refinement
+Rwp = 2.4634%
+GoF = 20.6478
+converged = True
+max shift/sigma = 0.09978
+a = 3.522844 +/- 4.13287e-06 A
+Uiso = 0.001029 +/- 0.000519859 A^2
+Biso = 0.0812 A^2
+size = 0.1894 um
+microstrain = 1208.98
+texture = {'C(4,1)': -0.15852079521230705}
+Y imported = -1.0844016; Y used = -0.7841402
+LeBail = False

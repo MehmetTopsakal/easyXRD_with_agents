@@ -1,0 +1,76 @@
+{
+  "wavelength_A": 0.1799,
+  "q_range_Ainv": [
+    1.8,
+    10.25
+  ],
+  "delta_q_Ainv": 0.001,
+  "n_bins": 8450,
+  "error_model": "azimuthal",
+  "le_bail": false,
+  "Rwp_percent": 2.463400450328213,
+  "GoF": 20.647788875931038,
+  "Nobs": 8450,
+  "converged": true,
+  "max_shift_over_sigma": 0.09977761889717066,
+  "space_group": "F m -3 m",
+  "a_cif_A": 3.52557618,
+  "a_refined_A": 3.5228442577387455,
+  "a_esd_A": 4.132868757822304e-06,
+  "volume_A3": 43.72001792457797,
+  "Uiso_A2": 0.0010289444715595177,
+  "Uiso_esd_A2": 0.0005198589301902245,
+  "Biso_A2": 0.08124219907984304,
+  "crystallite_size_um": 0.189356546058408,
+  "microstrain": 1208.979995698489,
+  "preferred_orientation": {
+    "model": "SH",
+    "order": 4,
+    "coefficients": {
+      "C(4,1)": -0.15852079521230705
+    }
+  },
+  "histogram_scale": 0.01730476841997665,
+  "instrument_Y_imported": -1.0844016461422603,
+  "instrument_Y_used": -0.7841402031824484,
+  "accepted_steps": {
+    "background": true,
+    "cell": true,
+    "size": true,
+    "strain": true,
+    "uiso": true,
+    "texture": true
+  },
+  "joint_cycles": [
+    {
+      "Rwp": 2.4642986359037566,
+      "GoF": 20.655317309293455,
+      "Nobs": 8450,
+      "converged": true,
+      "max_shift_over_sigma": 4.1227907440688
+    },
+    {
+      "Rwp": 2.463400450328213,
+      "GoF": 20.647788875931038,
+      "Nobs": 8450,
+      "converged": true,
+      "max_shift_over_sigma": 0.09977761889717066
+    }
+  ],
+  "varied_parameters": [
+    "0::A0",
+    "0::AUiso:0",
+    "0:0:C(4,1)",
+    "0:0:Mustrain;i",
+    "0:0:Size;i",
+    ":0:Back;0",
+    ":0:Back;1",
+    ":0:Back;2",
+    ":0:Back;3",
+    ":0:Back;4",
+    ":0:Back;5",
+    ":0:Back;6",
+    ":0:Back;7",
+    ":0:Scale"
+  ]
+}
